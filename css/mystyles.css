@@ -1,0 +1,62 @@
+body {
+    background-color: bisque;
+    padding: 0 40px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: #333;
+}
+
+h2 {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: #333;
+}
+
+p {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+li {
+    font-family: 'Georgia', serif;
+    margin-bottom: 10px;
+    line-height: 2;
+}
+
+ol > li {
+    margin-bottom: 80px;
+}
+
+.button-div {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#video-section {
+    text-align: center;
+    margin-top: 40px;
+}
+
+#video-section iframe {
+    display: block;
+    margin: 0 auto;
+}
+
+#tableau-section {
+    text-align: center;
+    margin: 40px auto;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 60px;
+}
